@@ -482,3 +482,4 @@
     initForm();
     initMarquee();
 }());
+
