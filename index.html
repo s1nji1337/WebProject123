@@ -16,7 +16,72 @@
 <body>
 
   
+<header class="header" id="top">
+  <video class="header__video" autoplay muted loop playsinline preload="auto" poster="video/poster.jpg">
+    <source src="video/hero.mp4" type="video/mp4">
+  </video>
+  <div class="header__shade"></div>
 
+  <!-- Меню: на смартфоне — фиксированная панель внизу экрана -->
+  <div class="topbar" id="topbar">
+    <div class="topbar__inner container">
+      <a class="topbar__logo" href="#top" aria-label="Drupal-coder — на главную">
+        <img src="img/logo.svg" width="130" height="25" alt="Drupal-coder">
+      </a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Главное меню">
+        <ul class="menu__list">
+          <li class="menu__item"><a class="menu__link is-active" href="#top">Поддержка Drupal</a></li>
+          <li class="menu__item menu__item--dropdown">
+            <button class="menu__link menu__toggle" type="button" aria-expanded="false" aria-haspopup="true">Администрирование</button>
+            <ul class="submenu">
+              <li><a href="#support">Миграция</a></li>
+              <li><a href="#support">Бэкапы</a></li>
+              <li><a href="#support">Аудит безопасности</a></li>
+              <li><a href="#support">Оптимизация скорости</a></li>
+              <li><a href="#support">Переезд на HTTPS</a></li>
+            </ul>
+          </li>
+          <li class="menu__item"><a class="menu__link" href="#tariffs">Продвижение</a></li>
+          <li class="menu__item"><a class="menu__link" href="#cases">Реклама</a></li>
+          <li class="menu__item menu__item--dropdown">
+            <button class="menu__link menu__toggle" type="button" aria-expanded="false" aria-haspopup="true">О нас</button>
+            <ul class="submenu">
+              <li><a href="#team">Команда</a></li>
+              <li><a href="#clients">DrupalGive</a></li>
+              <li><a href="#cases">Блог</a></li>
+              <li><a href="#faq">Курсы Drupal</a></li>
+            </ul>
+          </li>
+          <li class="menu__item"><a class="menu__link" href="#cases">Проекты</a></li>
+          <li class="menu__item"><a class="menu__link" href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="btn btn--outline topbar__cta" type="button" data-open-contact>Связь с нами</button>
+    </div>
+  </div>
+
+  <div class="hero container">
+    <div class="hero__text">
+      <h1 class="hero__title">Поддержка<br>сайтов на&nbsp;Drupal</h1>
+      <p class="hero__subtitle">Сопровождение и поддержка сайтов<br>на CMS Drupal любых версий и запущенности</p>
+      <a class="btn btn--outline hero__btn" href="#tariffs">Тарифы</a>
+    </div>
+    <ul class="stats">
+      <li class="stat stat--first">
+        <span class="stat__value">#1 <img src="img/cup.png" width="59" height="58" alt=""></span>
+        <span class="stat__text">Drupal-разработчик<br>в России по версии<br>Рейтинга Рунета</span>
+      </li>
+      <li class="stat"><span class="stat__value">3+</span><span class="stat__text">средний опыт<br>специалистов более<br>3 лет</span></li>
+      <li class="stat"><span class="stat__value">14</span><span class="stat__text">лет опыта в сфере<br>Drupal</span></li>
+      <li class="stat"><span class="stat__value">50+</span><span class="stat__text">модулей и тем<br>в формате DrupalGive</span></li>
+      <li class="stat"><span class="stat__value">90 000+</span><span class="stat__text">часов поддержки<br>сайтов на Drupal</span></li>
+      <li class="stat"><span class="stat__value">300+</span><span class="stat__text">Проектов<br>на поддержке</span></li>
+    </ul>
+  </div>
+</header>
 
 <main>
   <!-- Компетенции -->
